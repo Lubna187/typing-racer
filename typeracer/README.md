@@ -5,7 +5,7 @@ Words are painted on the road. The faster and more accurately you type them, the
 your car goes. At the finish line the game shows the race time and typing speed (WPM),
 and the best result is saved to `best.txt`.
 
-**Video demo:** ADD_VIDEO_LINK_HERE
+**Video demo:** https://www.youtube.com/watch?v=mr4GKE1TNh8
 
 All graphics are drawn by hand into a custom software framebuffer (`src/fb.c`). SDL is
 used only for the window, keyboard events and showing the finished pixel buffer.
